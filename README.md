@@ -13,7 +13,7 @@
 
 
 
-# Dot-Bar
+- # Dot-Bar
 
 A Nothing OS–inspired taskbar for Windows 11 — dot-matrix type, monochrome cards, a single red dot, and smooth animation on everything.
 
@@ -35,7 +35,7 @@ pinned and running apps, a dock-only mode, live modules (weather, music, CPU/RAM
 
 
 
-## Start menu:
+- ## Start menu:
 frosted glass, round app icons, instant search and pinned apps. Use a minimal one-column layout or a two-pane layout with widgets.
 
 
@@ -49,7 +49,7 @@ frosted glass, round app icons, instant search and pinned apps. Use a minimal on
 
 
 
-## Top bar and dynamic island:
+- ## Top bar and dynamic island:
 nine top bar styles, including a notch. The island morphs to show music, timers, volume, charging, notifications, mic and camera use, downloads and more.
 
 
@@ -66,20 +66,31 @@ nine top bar styles, including a notch. The island morphs to show music, timers,
 - ## Desktop widgets:
 - 85 widgets in squares, circles, pills and orbs, with 14 looks and 33 preset layouts. Each one opens its own card.
 
+<img width="1615" height="960" alt="1d0f98b6-9811-45a3-84c9-87d9421eb937-cover" src="https://github.com/user-attachments/assets/1aa96ad7-552e-49a9-87ff-45186cc35acf" />
 
-- **Widgets app:**
+- ## Widgets app:
 - one place to arrange the widget board, desktop, taskbar, top bar, island, notch, wallpaper and theme.
+<img width="1919" height="1078" alt="Screenshot 2026-12-13 160713" src="https://github.com/user-attachments/assets/31242b01-ba37-47cd-951b-93961b59ea7d" />
 
 
 - ## Themes and wallpapers:
 - 25 color themes, plus one built from your current wallpaper. Nothing-style wallpapers are drawn at your screen's resolution, and there's a Wallpaper Engine mode.
+<img width="1919" height="1079" alt="Screenshot 2026-12-13 161412" src="https://github.com/user-attachments/assets/126f18d0-b415-4d61-9a9f-461b80804b3b" />
+
+<img width="1919" height="1079" alt="Screenshot 2026-12-13 161509" src="https://github.com/user-attachments/assets/9e51e414-0116-45a4-8a2c-25633f1fd919" />
 
 
-- ## Built-in tools: status menu with a memory cleaner, notification center, calendar, focus timer, game mode, app launcher (Alt + R) and quick notes.
+
+- ## Built-in tools:
+- status menu with a memory cleaner, notification center, calendar, focus timer, game mode, app launcher (Alt + R) and quick notes.
+<img width="1919" height="1079" alt="Screenshot 2026-12-13 161840" src="https://github.com/user-attachments/assets/1a9daf95-1f86-463b-b1e5-081eae1662a6" />
+<img width="1916" height="1076" alt="Screenshot 2026-12-13 161856" src="https://github.com/user-attachments/assets/7628ad7b-ef90-436f-ad0f-e84042558aa0" />
+<img width="1917" height="1077" alt="Screenshot 2026-12-13 161915" src="https://github.com/user-attachments/assets/097f0e52-46e0-4505-a063-c48b79330ebd" />
 
 
 - ## Profile:
 - your name and picture in Start, Settings and the widget board.
+<img width="1919" height="1077" alt="Screenshot 2026-12-13 162216" src="https://github.com/user-attachments/assets/1edf592e-9fbc-4a19-837e-3f28bc0abc62" />
 
 ## Requirements
 Windows 11 (22H2 or newer). The installer needs no admin rights, and the .NET runtime is included.
