@@ -90,7 +90,7 @@ nine top bar styles, including a notch. The island morphs to show music, timers,
 
 - ## Profile:
 - your name and picture in Start, Settings and the widget board.
-<img width="1919" height="1077" alt="Screenshot 2026-12-13 162216" src="https://github.com/user-attachments/assets/1edf592e-9fbc-4a19-837e-3f28bc0abc62" />
+<img width="1919" height="1079" alt="Screenshot 2026-12-13 162414" src="https://github.com/user-attachments/assets/893588a2-ea9a-4947-b27a-aa225c6d2169" />
 
 ## Requirements
 Windows 11 (22H2 or newer). The installer needs no admin rights, and the .NET runtime is included.
